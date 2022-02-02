@@ -1,1 +1,3 @@
-greth
+Ik heb het filtersysteem kunnen presenteren voor de opdrachtgever. De opdrachtgever was erg tevreden met de ideeën. En dat we erg intensief nadachten over manieren van het verbeteren van het filtersysteem. Ik heb deze sprint veel schetsen moeten maken. En voor elke schets heb ik feedback kunnen verwerken. Het resultaat was een passende filtersysteem. 
+
+![](https://github.com/EmonaSantiago/chippr-beyco-improve-find-flow/blob/main/wiki_images/Schermafbeelding%202022-02-02%20om%2023.15.45.png)
